@@ -1,0 +1,1 @@
+ C:\\Users\\Public\\Kampus\\smester\ 7\\pemrograman\ mobail\\UTS\\.dart_tool\\flutter_build\\4e7115d9cb256cdb492667bff9bdf593\\native_assets.json: 
